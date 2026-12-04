@@ -24,6 +24,8 @@ The following fictional scripts are currently included in this repository:
 | **Tate No Yusha Alphabet** | `tate-no-yusha-alphabet.ttf` | *The Rising of the Shield Hero* | `A-Z`, `a-z` | Case-insensitive (mapped same) |
 | **Teyvat Language Alphabet** | `teyvat_languange_alfabet.ttf` | *Genshin Impact (Teyvat)* | `A-Z`, `a-z` | Case-insensitive (mapped same) |
 | **Zozan Runes** | `Zozan_runes-Regular_by_simon _secretsneakyalt.ttf` | - | `A-Z`, `a-z` | Yes (Dual-case support) |
+| **Ntelanguage Default** | `NTELanguage-Default.ttf` | *Neverness to Everness* | `A-Z`, `a-z`, punctuation | Case-insensitive (mapped same) |
+| **Ntelanguage Alternative** | `NTELanguage-Alternative.ttf` | *Neverness to Everness* | `A-Z`, `a-z` | Case-insensitive (mapped same) |
 
 > [!NOTE]
 > *Case-insensitive* indicates that only one set of character images (usually uppercase) was provided. The compiler automatically maps these glyphs to both uppercase and lowercase codes so typing in any casing renders correctly.
