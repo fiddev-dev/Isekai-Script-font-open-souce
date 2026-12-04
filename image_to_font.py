@@ -82,7 +82,9 @@ def extract_contours_from_image(img_path: str, threshold_val: int = 127):
     img = cv2.imread(img_path, cv2.IMREAD_UNCHANGED)
     if img is None:
         raise ValueError(f"Could not load image: {img_path}")
-
+    if img.dtype == np.uint16:
+        img = (img / 256).astype(np.uint8)
+    
     # Handle transparent background
     if len(img.shape) == 3 and img.shape[2] == 4:
         # Separate channels
